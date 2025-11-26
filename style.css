@@ -1,0 +1,147 @@
+/* CORES:
+   Bordô: #7a1f3d
+   Bege claro: #f3e6d8
+   Branco: #fff
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #f3e6d8;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background-color: #7a1f3d;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    opacity: 0.7;
+}
+
+/* BANNER */
+#banner {
+    background: url("https://images.unsplash.com/photo-1616384109702-3b6e25a78807?auto=format&fit=crop&w=1000&q=60") 
+        center/cover no-repeat;
+    height: 330px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-shadow: 1px 1px 3px black;
+}
+
+#banner h2 {
+    font-size: 36px;
+}
+
+#banner p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* SOBRE */
+#sobre {
+    padding: 40px;
+    text-align: center;
+}
+
+#sobre h2 {
+    color: #7a1f3d;
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+/* PRODUTOS */
+#produtos {
+    padding: 40px;
+    background-color: #fff;
+}
+
+#produtos h2 {
+    text-align: center;
+    color: #7a1f3d;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.produtos-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+.produto {
+    background-color: #f3e6d8;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.produto img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.produto h3 {
+    margin-top: 10px;
+    color: #7a1f3d;
+}
+
+.produto span {
+    display: block;
+    margin: 8px 0;
+    font-weight: bold;
+}
+
+button {
+    background-color: #7a1f3d;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* FOOTER */
+footer {
+    background-color: #7a1f3d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.copy {
+    margin-top: 10px;
+    font-size: 14px;
+}
